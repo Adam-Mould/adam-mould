@@ -110,7 +110,7 @@ export const projects: Array<Project> = [
     context: 'Technical co-founder & sole engineer',
     description:
       'Digital memorials you open by scanning a small etched emblem, with a person’s photographs, film and voice recordings behind it. I co-founded it with a non-technical partner and built the whole product myself, from the first commit to launch.',
-    link: { href: 'https://www.alegacybeyond.dev', label: 'alegacybeyond.dev' },
+    link: { href: 'https://www.alegacybeyond.com', label: 'alegacybeyond.com' },
   },
   {
     name: 'Milton Keynes College',
