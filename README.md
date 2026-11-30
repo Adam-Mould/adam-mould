@@ -7,7 +7,7 @@ By day I lead the frontend of [Scenario Builder](https://www.transitionzero.org/
 ### Selected work
 
 - [Scenario Builder](https://www.transitionzero.org/products/scenario-builder), now past 1,000 users. I rebuilt the frontend from the ground up and built AMP, its AI assistant.
-- [A Legacy Beyond](https://www.alegacybeyond.dev), digital memorials you open by scanning an etched emblem. I'm the technical co-founder and the only engineer, and built it from the first commit to launch.
+- [A Legacy Beyond](https://www.alegacybeyond.com), digital memorials you open by scanning an etched emblem. I'm the technical co-founder and the only engineer, and built it from the first commit to launch.
 
 ### How I work
 
